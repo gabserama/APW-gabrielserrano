@@ -1,7 +1,7 @@
  # UD2. nstal·lació de Nextcloud i domini de confiança · Pràctica G01
 **Alumne/a:** Gabriel Serrano Amado
 ## 1. Variació
-- Port:8080
+- Port:8080 i 8081
 - Projecte:
 - Adreça de la MV:10.20.9.226
 ## 2. Pràctica: títol
