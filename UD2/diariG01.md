@@ -1,4 +1,4 @@
- # UD2. Gestió d'arxius web · Pràctica G0
+ # UD2. nstal·lació de Nextcloud i domini de confiança · Pràctica G01
 **Alumne/a:** Gabriel Serrano Amado
 ## 1. Variació
 - Port:8080
