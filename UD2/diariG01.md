@@ -10,10 +10,10 @@ confiança
 ## 3. Errors i com els he resolt
 En la captura n4, ja vaj posar la meua ip al .env , per el tant el nextcloud em va funcionar a la primera i no va donar error.
 ## 4. Respostes
-![Descripció de la captura](/github_apw/UD2/CAPTURES/practica_G1/1.png)
-![Descripció de la captura](/github_apw/UD2/CAPTURES/practica_G1/2.png)
-![Descripció de la captura](/github_apw/UD2/CAPTURES/practica_G1/3.png)
-![Descripció de la captura](/github_apw/UD2/CAPTURES/practica_G1/4.png)
+![Descripció de la captura](CAPTURES/practica_G1/1.png)
+![Descripció de la captura](CAPTURES/practica_G1/2.png)
+![Descripció de la captura](CAPTURES/practica_G1/3.png)
+![Descripció de la captura](CAPTURES/practica_G1/4.png)
 
 a) Què significa "${NC_PORT}:80" al compose.yml?
 El port de la maquina virtual.
