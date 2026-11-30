@@ -5,26 +5,23 @@
 - Projecte:
 - Adreça de la MV:10.20.9.226
 ## 2. Pràctica: títol
-Pràctica G1 · Instal·lació de Nextcloud i domini de
-confiança
+Pràctica G0 · Preparar la MV: instal·lar Docker Engine
+amb Compose
 ## 3. Errors i com els he resolt
-En la captura n4, ja vaj posar la meua ip al .env , per el tant el nextcloud em va funcionar a la primera i no va donar error.
+Durant la preparació de la màquina virtual, he comprovat la connexió de xarxa i la configuració de la IP.
 ## 4. Respostes
-![Descripció de la captura](/github_apw/UD2/CAPTURES/practica_G1/1.png)
-![Descripció de la captura](/github_apw/UD2/CAPTURES/practica_G1/2.png)
-![Descripció de la captura](/github_apw/UD2/CAPTURES/practica_G1/3.png)
-![Descripció de la captura](/github_apw/UD2/CAPTURES/practica_G1/4.png)
+![Captura 1](CAPTURES/practica_G0/1.png)
 
-a) Què significa "${NC_PORT}:80" al compose.yml?
-El port de la maquina virtual.
-b) On queden guardats els fitxers que pujaràs i per què sobreviuen si s'elimina el
-contenidor?
-Es queden guardats a github.
-c) Per què db i app comparteixen la contrasenya de la base de dades i d'on la lligen?
-Perque tenen que autentificarse a la base de dades de mariadb
-d) Per què .env no es puja a Git?
-Perque hi han datos importants com contraseñes.
-e) Per què té Nextcloud la protecció de dominis de confiança?
-Per a evitar cualquier fraude.
+
+![Status](CAPTURES/practica_G0/2.png)
+
+1) Què diferència hi ha entre docker run i docker compose up?
+
+docker run serveix per crear i executar un contenidor individual a partir d'una imatge. En canvi, docker compose up serveix per iniciar tots els serveis definits en un fitxer compose.yml, com ara una aplicació i la seua base de dades.
+
+2) Per què afegim el nostre usuari al grup docker?
+
+Per poder executar ordres de Docker sense haver d'escriure sudo cada vegada. Els usuaris que pertanyen al grup docker tenen permisos molt elevats, pràcticament equivalents als de root, per això només se han de afegir usuaris de confiança.
+
 
 ## 5. Estat final
